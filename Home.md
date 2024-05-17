@@ -1,6 +1,6 @@
 # Contractualization Module
 
-## Project Description and Objectives
+## Project Description
 
 The Contractualization Module aims to manage the generation and administration of bilateral and ecosystem contracts within the Prometheus X (PTX) dataspace.
 
