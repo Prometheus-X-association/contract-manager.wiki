@@ -20,7 +20,7 @@ A bilateral contract is useful when exchanging data between two B2B participants
 
 #### CRUD Routes
 
-- Create a contract: `POST /bilaterals/`
+- [Create a contract](contract-manager/wiki/): `POST /bilaterals/`
 - Get all contracts: `GET /bilaterals/all/`
 - Get contracts for a given DID: `GET /bilaterals/for/:did`
 - Get a contract: `GET /bilaterals/:id`
