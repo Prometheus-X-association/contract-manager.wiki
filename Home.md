@@ -20,9 +20,9 @@ A bilateral contract is useful when exchanging data between two B2B participants
 
 #### CRUD Routes
 
-- [Create a contract](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-POST-Create): `POST /bilaterals/`
-- [Get all contracts](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-GET-all): `GET /bilaterals/all/`
-- [Get contracts for a given DID](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-GET-For): `GET /bilaterals/for/:did`
+- [Create a contract](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-POST---Create): `POST /bilaterals/`
+- [Get all contracts](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-GET---all): `GET /bilaterals/all/`
+- [Get contracts for a given DID](/Prometheus-X-association/contract-manager/wiki/Bilateral---Contract-GET-For): `GET /bilaterals/for/:did`
 - [Get a contract](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-GET-‐-One): `GET /bilaterals/:id`
 - [Update a contract](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-PUT-‐-Update): `PUT /bilaterals/:id`
 
