@@ -20,29 +20,29 @@ A bilateral contract is useful when exchanging data between two B2B participants
 
 #### CRUD Routes
 
-- [Create a contract](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-GET-all): `POST /bilaterals/`
-- Get all contracts: `GET /bilaterals/all/`
-- Get contracts for a given DID: `GET /bilaterals/for/:did`
-- Get a contract: `GET /bilaterals/:id`
-- Update a contract: `PUT /bilaterals/:id`
+- [Create a contract](/Prometheus-X-association/contract-manager/wiki/): `POST /bilaterals/`
+- [Get all contracts](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-GET-all): `GET /bilaterals/all/`
+- [Get contracts for a given DID](/Prometheus-X-association/contract-manager/wiki/): `GET /bilaterals/for/:did`
+- [Get a contract](/Prometheus-X-association/contract-manager/wiki/): `GET /bilaterals/:id`
+- [Update a contract](/Prometheus-X-association/contract-manager/wiki/): `PUT /bilaterals/:id`
 
 #### Adding Negotiators
 
-- Add a contract negotiator: `PUT /bilaterals/negotiator/:id`
+- [Add a contract negotiator](/Prometheus-X-association/contract-manager/wiki/): `PUT /bilaterals/negotiator/:id`
 
 #### Signing
 
-- Sign a contract: `PUT /bilaterals/sign/:id`
-- Revoke a contract signature: `DELETE /bilaterals/sign/revoke/:id/:did`
+- [Sign a contract](/Prometheus-X-association/contract-manager/wiki/): `PUT /bilaterals/sign/:id`
+- [Revoke a contract signature](/Prometheus-X-association/contract-manager/wiki/): `DELETE /bilaterals/sign/revoke/:id/:did`
 
 #### Injecting ODRL Contractual Policy
 
-- Inject a policy: `PUT /bilaterals/policy/:id`
-- Inject policies: `PUT /bilaterals/policies/:id`
+- [Inject a policy](/Prometheus-X-association/contract-manager/wiki/): `PUT /bilaterals/policy/:id`
+- [Inject policies](/Prometheus-X-association/contract-manager/wiki/): `PUT /bilaterals/policies/:id`
 
 #### Resource Access Management
 
-- Check data exploitability: `POST /bilaterals/check-exploitability/:id`
+- [Check data exploitability](/Prometheus-X-association/contract-manager/wiki/): `POST /bilaterals/check-exploitability/:id`
 
 ## Ecosystem Contract (Data Space Use Case)
 
@@ -52,41 +52,41 @@ An ecosystem contract or "Data Space Use Case" is a contract established between
 
 #### CRUD
 
-- Create a contract: `POST /contracts/`
-- Get all contracts: `GET /contracts/all/`
-- Get contracts for a given DID: `GET /contracts/for/:did`
-- Get a contract: `GET /contracts/:id`
-- Update a contract: `PUT /contracts/:id`
+- [Create a contract](/Prometheus-X-association/contract-manager/wiki/): `POST /contracts/`
+- [Get all contracts](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/all/`
+- [Get contracts for a given DID](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/for/:did`
+- [Get a contract](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/:id`
+- [Update a contract](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/:id`
 
 #### Signing
 
-- Sign a contract: `PUT /contracts/sign/:id`
-- Revoke a contract signature: `DELETE /contracts/sign/revoke/:id/:did`
+- [Sign a contract](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/sign/:id`
+- [Revoke a contract signature](/Prometheus-X-association/contract-manager/wiki/): `DELETE /contracts/sign/revoke/:id/:did`
 
 #### Access Control
 
-- Check exploitability by role: `POST /contracts/role/exploitability/:id/:role`
+- Check exploitability by role](/Prometheus-X-association/contract-manager/wiki/): `POST /contracts/role/exploitability/:id/:role`
 
 #### Digital Policy Management
 
 ##### Role and Obligation
 
-- Inject a policy: `PUT /contracts/policy/:id`
-- Inject policies: `PUT /contracts/policies/:id`
-- Inject policies for a role: `PUT /contracts/policies/role/:id`
-- Inject policies for roles: `PUT /contracts/policies/roles/:id`
+- Inject a policy](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policy/:id`
+- Inject policies](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policies/:id`
+- Inject policies for a role](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policies/role/:id`
+- Inject policies for roles](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policies/roles/:id`
 
 ##### Service Offerings
 
-- Get policy for a service offering: `GET /contracts/serviceoffering/:id`
-- Inject offering policies: `PUT /contracts/policies/offering/:id`
-- Delete offering policies: `DELETE /contracts/policies/offering/:contractId/:offeringId/:participantId`
+- Get policy for a service offering](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/serviceoffering/:id`
+- Inject offering policies](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policies/offering/:id`
+- Delete offering policies](/Prometheus-X-association/contract-manager/wiki/): `DELETE /contracts/policies/offering/:contractId/:offeringId/:participantId`
 
 #### Data Processing Chain
 
-- List available data processings in the contract chain: `GET /contracts/processings/:id`
-- Add data processing chain to the contract: `POST /contracts/processings/:id`
-- Insert a new data processing into the chain at a specific index: `PUT /contracts/processings/insert/:id/:index`
-- Update a specific data processing in the chain: `PUT /contracts/processings/update/:id`
-- Delete a specific data processing in the chain: `DELETE /contracts/processings/:id`
-- Delete a specific data processing in the chain by index: `DELETE /contracts/processings/:id/:index`
+- List available data processings in the contract chain](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/processings/:id`
+- Add data processing chain to the contract](/Prometheus-X-association/contract-manager/wiki/): `POST /contracts/processings/:id`
+- Insert a new data processing into the chain at a specific index](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/processings/insert/:id/:index`
+- Update a specific data processing in the chain](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/processings/update/:id`
+- Delete a specific data processing in the chain](/Prometheus-X-association/contract-manager/wiki/): `DELETE /contracts/processings/:id`
+- Delete a specific data processing in the chain by index](/Prometheus-X-association/contract-manager/wiki/): `DELETE /contracts/processings/:id/:index`
