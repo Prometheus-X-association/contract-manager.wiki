@@ -24,7 +24,7 @@ A bilateral contract is useful when exchanging data between two B2B participants
 - [Get all contracts](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-GET-all): `GET /bilaterals/all/`
 - [Get contracts for a given DID](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-GET-For): `GET /bilaterals/for/:did`
 - [Get a contract](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-GET-‐-One): `GET /bilaterals/:id`
-- [Update a contract](/Prometheus-X-association/contract-manager/wiki/): `PUT /bilaterals/:id`
+- [Update a contract](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-PUT-‐-Update): `PUT /bilaterals/:id`
 
 #### Adding Negotiators
 
