@@ -52,7 +52,7 @@ An ecosystem contract or "Data Space Use Case" is a contract established between
 
 #### CRUD
 
-- [Create a contract](/Prometheus-X-association/contract-manager/wiki/): `POST /contracts/`
+- [Create a contract](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-POST-Create): `POST /contracts/`
 - [Get all contracts](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/all/`
 - [Get contracts for a given DID](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/for/:did`
 - [Get a contract](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/:id`
