@@ -45,7 +45,7 @@ Example success response:
 
 ```json
 {
-  "_id": "...",
+  "_id": "50726f6d6574686575732d58",
   "signatures": [
     {
       "party": "corporation A",
