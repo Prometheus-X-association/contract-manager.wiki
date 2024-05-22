@@ -59,7 +59,7 @@ Example error response:
 
 ```json
 {
-  "error": "An error occurred while adding the contract negotiator:",
+  "error": "An error occurred while adding the contract negotiator: ...",
   "message": "The contract does not exist."
 }
 ```
