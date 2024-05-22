@@ -1,5 +1,5 @@
 # PUT /bilaterals/policy/:id Endpoint
-The `PUT /bilaterals/policy/:id` endpoint is used to inject or update a policy into an existing bilateral contract. This operation allows you to dynamically modify the permissions and prohibitions associated with a contract by incorporating predefined policy rules.
+The `PUT /bilaterals/policy/:id` endpoint is used to inject or update a policy into an existing bilateral contract. This operation allows you to dynamically modify the ODRL permissions and prohibitions associated with a contract by incorporating predefined policy rules.
 
 ## Description
 This endpoint takes a contract ID and a policy ID as input, along with optional replacement values. It retrieves the corresponding policy rule from a centralized rules catalog, applies the replacement values if provided, and injects or updates the policy within the specified contract.
