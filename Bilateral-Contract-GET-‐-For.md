@@ -70,4 +70,3 @@ GET /api/bilaterals/for/participant456?hasSigned=true
 
 - The participant ID passed as a parameter is base64-encoded and decoded in the service before being used for the query.
 - In the future, this endpoint will be updated to use decentralized DIDs instead of centralized participant IDs.
-- The `negotiator` and `signed` filters are constructed based on the `isParticipant` and `hasSigned` parameters.
