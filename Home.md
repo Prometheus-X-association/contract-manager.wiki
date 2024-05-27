@@ -82,7 +82,7 @@ An ecosystem contract or "Data Space Use Case" is a contract established between
 - [Inject offering policies](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policies/offering/:id`
 - [Delete offering policies](/Prometheus-X-association/contract-manager/wiki/): `DELETE /contracts/policies/offering/:contractId/:offeringId/:participantId`
 
-#### Data Processing Chain
+#### Data Processing Chain (WIP)
 
 - [List available data processings in the contract chain](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/processings/:id`
 - [Add data processing chain to the contract](/Prometheus-X-association/contract-manager/wiki/): `POST /contracts/processings/:id`
