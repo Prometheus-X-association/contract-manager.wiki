@@ -28,21 +28,21 @@ A bilateral contract is useful when exchanging data between two B2B participants
 
 #### Adding Negotiators
 
-- [Add a contract negotiator](/Prometheus-X-association/contract-manager/wiki/): `PUT /bilaterals/negotiator/:id`
+- [Add a contract negotiator](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-PUT-‐-Negociator): `PUT /bilaterals/negotiator/:id`
 
 #### Signing
 
-- [Sign a contract](/Prometheus-X-association/contract-manager/wiki/): `PUT /bilaterals/sign/:id`
-- [Revoke a contract signature](/Prometheus-X-association/contract-manager/wiki/): `DELETE /bilaterals/sign/revoke/:id/:did`
+- [Sign a contract](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-PUT-‐-Sign): `PUT /bilaterals/sign/:id`
+- [Revoke a contract signature](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-DELETE-‐-Revoke-Signature): `DELETE /bilaterals/sign/revoke/:id/:did`
 
 #### Injecting ODRL Contractual Policy
 
-- [Inject a policy](/Prometheus-X-association/contract-manager/wiki/): `PUT /bilaterals/policy/:id`
-- [Inject policies](/Prometheus-X-association/contract-manager/wiki/): `PUT /bilaterals/policies/:id`
+- [Inject a policy](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-PUT-‐-Policy): `PUT /bilaterals/policy/:id`
+- [Inject policies](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-PUT-‐-Policies): `PUT /bilaterals/policies/:id`
 
 #### Resource Access Management
 
-- [Check data exploitability](/Prometheus-X-association/contract-manager/wiki/): `POST /bilaterals/check-exploitability/:id`
+- [Check data exploitability](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-POST-‐-Policy-Exploitability): `POST /bilaterals/check-exploitability/:id`
 
 ## Ecosystem Contract (Data Space Use Case)
 
@@ -52,20 +52,20 @@ An ecosystem contract or "Data Space Use Case" is a contract established between
 
 #### CRUD
 
-- [Create a contract](/Prometheus-X-association/contract-manager/wiki/Bilateral-Contract-POST-Create): `POST /contracts/`
-- [Get all contracts](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/all/`
-- [Get contracts for a given DID](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/for/:did`
-- [Get a contract](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/:id`
-- [Update a contract](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/:id`
+- [Create a contract](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-POST-‐-Create): `POST /contracts/`
+- [Get all contracts](/Prometheus-X-association/contract-manager/wiki/Ecoystem-Contract-GET-‐-All): `GET /contracts/all/`
+- [Get contracts for a given DID](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-GET-‐-For): `GET /contracts/for/:did`
+- [Get a contract](/Prometheus-X-association/contract-manager/wiki/Ecoystem-Contract-GET-‐-One): `GET /contracts/:id`
+- [Update a contract](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-PUT-‐-Update): `PUT /contracts/:id`
 
 #### Signing
 
-- [Sign a contract](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/sign/:id`
-- [Revoke a contract signature](/Prometheus-X-association/contract-manager/wiki/): `DELETE /contracts/sign/revoke/:id/:did`
+- [Sign a contract](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-PUT-‐-Sign): `PUT /contracts/sign/:id`
+- [Revoke a contract signature](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-DELETE-‐-Revoke-Signature): `DELETE /contracts/sign/revoke/:id/:did`
 
 #### Access Control
 
-- [Check exploitability by role](/Prometheus-X-association/contract-manager/wiki/): `POST /contracts/role/exploitability/:id/:role`
+- [Check exploitability by role](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-POST-‐-Policy-Exploitability): `POST /contracts/role/exploitability/:id/:role`
 
 #### Digital Policy Management
 
