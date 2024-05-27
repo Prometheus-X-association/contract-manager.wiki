@@ -78,7 +78,7 @@ An ecosystem contract or "Data Space Use Case" is a contract established between
 
 ##### Service Offerings
 
-- [Get policy for a service offering](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/serviceoffering/:id`
+- [Get a service offering](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-Get-‐-Service-Offering): `GET /contracts/serviceoffering/:id`
 - [Inject offering policies](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-PUT-‐-Policies-for-Offering): `PUT /contracts/policies/offering/:id`
 - [Delete offering policies](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-DELETE-‐-Policies-For-Offering): `DELETE /contracts/policies/offering/:contractId/:offeringId/:participantId`
 
