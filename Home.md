@@ -71,16 +71,16 @@ An ecosystem contract or "Data Space Use Case" is a contract established between
 
 ##### Role and Obligation
 
-- [Inject a policy](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policy/:id`
-- [Inject policies](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policies/:id`
-- [Inject policies for a role](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policies/role/:id`
-- [Inject policies for roles](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policies/roles/:id`
+- [Inject a policy](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-PUT-‐-Policy): `PUT /contracts/policy/:id`
+- [Inject policies](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-PUT-‐-Policies): `PUT /contracts/policies/:id`
+- [Inject policies for a role](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-PUT-‐-Policies-For-Role): `PUT /contracts/policies/role/:id`
+- [Inject policies for roles](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-PUT-‐-Policies-For-Roles): `PUT /contracts/policies/roles/:id`
 
 ##### Service Offerings
 
 - [Get policy for a service offering](/Prometheus-X-association/contract-manager/wiki/): `GET /contracts/serviceoffering/:id`
-- [Inject offering policies](/Prometheus-X-association/contract-manager/wiki/): `PUT /contracts/policies/offering/:id`
-- [Delete offering policies](/Prometheus-X-association/contract-manager/wiki/): `DELETE /contracts/policies/offering/:contractId/:offeringId/:participantId`
+- [Inject offering policies](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-PUT-‐-Policies-for-Offering): `PUT /contracts/policies/offering/:id`
+- [Delete offering policies](/Prometheus-X-association/contract-manager/wiki/Ecosystem-Contract-DELETE-‐-Policies-For-Offering): `DELETE /contracts/policies/offering/:contractId/:offeringId/:participantId`
 
 #### Data Processing Chain (WIP)
 
