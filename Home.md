@@ -1,5 +1,7 @@
 # Contractualization Module
 
+This project is using [the PTX ODRL Manager](https://github.com/Prometheus-X-association/odrl-manager/wiki)
+
 ## Project Description
 
 The Contractualization Module aims to manage the generation and administration of bilateral and ecosystem contracts within the Prometheus X (PTX) dataspace.
