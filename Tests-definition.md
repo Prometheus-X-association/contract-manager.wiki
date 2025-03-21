@@ -1,4 +1,6 @@
-# Tests definition
+## How to run tests
+
+Follow this [link](https://github.com/Prometheus-X-association/contract-manager?tab=readme-ov-file#contract-agent-tests) to run the tests suite.
 
 ## Contract agent
 
